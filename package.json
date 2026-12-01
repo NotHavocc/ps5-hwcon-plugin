@@ -1,6 +1,10 @@
 {
   "name": "ps5-hardware-control",
   "version": "2.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NotHavocc/ps5-hwcon-plugin.git"
+  },
   "description": "Decky Loader plugin for PS5 fan, CPU/GPU governor and LED control on Linux",
   "type": "module",
   "scripts": {
